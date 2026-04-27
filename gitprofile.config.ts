@@ -7,7 +7,7 @@ const CONFIG = {
 
   projects: {
     github: {
-      display: true,
+      display: false,
       header: 'GitHub Projects',
       mode: 'automatic',
       automatic: {
@@ -283,8 +283,7 @@ const CONFIG = {
     },
   },
 
-  footer:
-    'Built with <a class="text-primary" href="https://github.com/arifszn/gitprofile" target="_blank" rel="noreferrer">GitProfile</a> by Fahad Amin',
+  footer: '',
 
   enablePWA: true,
 };

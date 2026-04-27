@@ -218,7 +218,6 @@ const GitProfile = ({ config }: { config: Config }) => {
                     <DetailsCard
                       profile={profile}
                       loading={loading}
-                      github={sanitizedConfig.github}
                       social={sanitizedConfig.social}
                     />
                     {sanitizedConfig.skills.length !== 0 && (
