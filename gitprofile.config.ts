@@ -77,10 +77,26 @@ const CONFIG = {
   },
 
   seo: {
-    title: 'Fahad Amin | Flutter Developer Portfolio',
+    title: 'Fahad Amin - Flutter Developer | Mobile App Engineer',
     description:
-      'Flutter developer with 5+ years of experience delivering high-quality cross-platform products, payments, maps, and scalable mobile experiences.',
+      'Fahad Amin is a Flutter Developer with 5+ years of experience building cross-platform mobile apps using Flutter and Dart, including payments, maps, Firebase, and CI/CD.',
     imageURL: 'https://avatars.githubusercontent.com/u/27143233?v=4',
+    keywords: [
+      'Fahad Amin',
+      'Fahad Amin Flutter Developer',
+      'Flutter Developer',
+      'Flutter Developer Pakistan',
+      'Dart Developer',
+      'Mobile App Developer',
+      'Cross Platform App Developer',
+      'Flutter Engineer',
+      'Firebase Flutter',
+      'Flutter Portfolio',
+    ],
+    siteUrl: 'https://fadikhan96.github.io/portfolio/',
+    author: 'Fahad Amin',
+    jobTitle: 'Flutter Developer',
+    location: 'Pakistan',
   },
 
   social: {
