@@ -7,13 +7,13 @@ const CONFIG = {
 
   profile: {
     name: 'Fahad Amin',
-    bio: 'Team Lead / Senior Mobile Engineer (Flutter)',
+    bio: 'Team Lead / Senior Mobile Engineer',
     location: 'Islamabad, Pakistan',
     company: 'Global Financial Media (Mubasher)',
   },
 
   summary:
-    'Flutter Team Lead with 6 years of mobile development experience, including fintech, payments and trading products at PaySky and Mubasher. I lead a team of five and own Tadawuly production releases to Google Play and the App Store (about 75,000 Android users over 90 days, per Crashlytics), and I set the V3 design-system standard.\n\nMy work covers real-time market data over WebSocket and Socket.IO, trading and brokerage flows, crash triage and performance profiling, and AI product features such as streaming chat and a live voice assistant over WebRTC. I also build the engineering standards around that work: guard tests, PR check scripts, project rulebooks and custom Claude skills, with a failing-first test for every fix.',
+    'Mobile engineering team lead with 6 years of experience across Flutter, Android and iOS, including fintech, payments and trading products at PaySky and Mubasher. I lead a team of five and own Tadawuly production releases to Google Play and the App Store (about 75,000 Android users over 90 days, per Crashlytics), and I set the V3 design-system standard.\n\nMy work covers real-time market data over WebSocket and Socket.IO, trading and brokerage flows, crash triage and performance profiling, and AI product features such as streaming chat and a live voice assistant over WebRTC. I also build the engineering standards around that work: guard tests, PR check scripts, project rulebooks and custom Claude skills, with a failing-first test for every fix.',
 
   projects: {
     github: {
@@ -119,15 +119,17 @@ const CONFIG = {
   },
 
   seo: {
-    title: 'Fahad Amin - Flutter Team Lead | Senior Mobile Engineer',
+    title: 'Fahad Amin - Team Lead | Senior Mobile Engineer',
     description:
-      'Fahad Amin is a Flutter Team Lead and Senior Mobile Engineer with 6 years of experience building fintech, payments and trading apps, including Tadawuly, EasyTrade, mTrade and Yalla Super App.',
+      'Fahad Amin is a mobile engineering team lead with 6 years of experience building fintech, payments and trading apps across Flutter, Android and iOS, including Tadawuly, EasyTrade, mTrade and Yalla Super App.',
     imageURL: 'https://avatars.githubusercontent.com/u/27143233?v=4',
     keywords: [
       'Fahad Amin',
       'Fahad Amin Flutter Developer',
-      'Flutter Team Lead',
+      'Mobile Engineering Team Lead',
       'Senior Mobile Engineer',
+      'iOS Developer',
+      'Android Developer',
       'Flutter Developer',
       'Flutter Developer Pakistan',
       'Dart Developer',
