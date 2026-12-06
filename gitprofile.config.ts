@@ -233,7 +233,7 @@ const CONFIG = {
       company: 'PaySky',
       position: 'Flutter Developer',
       from: 'Aug 2023',
-      to: 'Jul 2025',
+      to: 'Aug 2025',
       companyLink: 'https://paysky.io/',
     },
     {
