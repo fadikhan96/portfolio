@@ -2,6 +2,13 @@ export interface SanitizedGithub {
   username: string;
 }
 
+export interface SanitizedProfileOverride {
+  name?: string;
+  bio?: string;
+  location?: string;
+  company?: string;
+}
+
 export interface SanitizedGitHubProjects {
   display: boolean;
   header: string;
@@ -142,6 +149,8 @@ export interface SanitizedThemeConfig {
 
 export interface SanitizedConfig {
   github: SanitizedGithub;
+  profile: SanitizedProfileOverride;
+  summary: string;
   projects: SanitizedProjects;
   seo: SanitizedSEO;
   social: SanitizedSocial;

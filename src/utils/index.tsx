@@ -31,6 +31,13 @@ export const getSanitizedConfig = (
       github: {
         username: config.github.username,
       },
+      profile: {
+        name: config?.profile?.name,
+        bio: config?.profile?.bio,
+        location: config?.profile?.location,
+        company: config?.profile?.company,
+      },
+      summary: config?.summary || '',
       projects: {
         github: {
           display: config?.projects?.github?.display ?? true,

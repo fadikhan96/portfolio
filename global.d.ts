@@ -378,11 +378,43 @@ interface ThemeConfig {
   customTheme?: CustomTheme;
 }
 
+interface ProfileOverride {
+  /**
+   * Display name. Falls back to the GitHub profile name.
+   */
+  name?: string;
+
+  /**
+   * Headline shown under the name. Falls back to the GitHub bio.
+   */
+  bio?: string;
+
+  /**
+   * Location. Falls back to the GitHub location.
+   */
+  location?: string;
+
+  /**
+   * Current company. Falls back to the GitHub company.
+   */
+  company?: string;
+}
+
 interface Config {
   /**
    * GitHub config
    */
   github: Github;
+
+  /**
+   * Overrides for the values pulled from the GitHub profile
+   */
+  profile?: ProfileOverride;
+
+  /**
+   * Professional summary shown at the top of the main column
+   */
+  summary?: string;
 
   /**
    * Vite's base url

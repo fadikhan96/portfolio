@@ -21,6 +21,7 @@ import AvatarCard from './avatar-card';
 import { Profile } from '../interfaces/profile';
 import DetailsCard from './details-card';
 import SkillCard from './skill-card';
+import SummaryCard from './summary-card';
 import ExperienceCard from './experience-card';
 import EducationCard from './education-card';
 import CertificationCard from './certification-card';
@@ -108,10 +109,10 @@ const GitProfile = ({ config }: { config: Config }) => {
 
       setProfile({
         avatar: data.avatar_url,
-        name: data.name || ' ',
-        bio: data.bio || '',
-        location: data.location || '',
-        company: data.company || '',
+        name: sanitizedConfig.profile.name || data.name || ' ',
+        bio: sanitizedConfig.profile.bio || data.bio || '',
+        location: sanitizedConfig.profile.location || data.location || '',
+        company: sanitizedConfig.profile.company || data.company || '',
       });
 
       if (!sanitizedConfig.projects.github.display) {
@@ -126,6 +127,10 @@ const GitProfile = ({ config }: { config: Config }) => {
     }
   }, [
     sanitizedConfig.github.username,
+    sanitizedConfig.profile.name,
+    sanitizedConfig.profile.bio,
+    sanitizedConfig.profile.location,
+    sanitizedConfig.profile.company,
     sanitizedConfig.projects.github.display,
     getGithubProjects,
   ]);
@@ -248,6 +253,12 @@ const GitProfile = ({ config }: { config: Config }) => {
                 </div>
                 <div className="lg:col-span-2 col-span-1">
                   <div className="grid grid-cols-1 gap-6">
+                    {sanitizedConfig.summary && (
+                      <SummaryCard
+                        loading={loading}
+                        summary={sanitizedConfig.summary}
+                      />
+                    )}
                     {sanitizedConfig.projects.github.display && (
                       <GithubProjectCard
                         header={sanitizedConfig.projects.github.header}
